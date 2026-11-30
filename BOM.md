@@ -17,4 +17,4 @@
  
 | Material | Uso |
 |---|---|
-| Acrílico 3 mm | Componentes de soporte de electrónica |
+| Acrílico | Componentes de soporte de electrónica |
