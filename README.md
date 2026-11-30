@@ -5,6 +5,7 @@ Desarrollo de un robot autoequilibrado mediante un controlador PID, sensores ine
 * **Felipe Medina**
 * **Joaquín Sansur**
 * **Sebastián Valdés**
+## Información Académica
 * **Institución:** Universidad de Chile
 * **Facultad:** Facultad de Ciencias Físicas y Matemáticas (FCFM)  
 * **Departamento:** Departamento de Ingeniería Mecánica (DIMEC)
