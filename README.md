@@ -13,4 +13,6 @@ Desarrollo de un robot autoequilibrado mediante un controlador PID, sensores ine
 * **Asignatura:** ME4250 Mecatrónica (Semestre 2026-2)
 ## Descripción del Proyecto
 
-Buzz-Bot es un Mini Robot Auto-Balancín diseñado para mantener el equilibrio dinámico sobre dos ruedas mediante un sistema de control automático PID (Proporcional-Integral-Derivativo). El robot mide continuamente su inclinación y ajusta la velocidad y el sentido de giro de sus motores para corregir desviaciones respecto a la posición de equilibrio, buscando mantener una postura vertical estable frente a perturbaciones externas.
+Buzz-Bot es un mini robot autobalancín inspirado en la nave espacial de Buzz Lightyear, personaje de la película *Toy Story*. El proyecto busca integrar un diseño inspirado en dicha nave con un sistema de equilibrio dinámico sobre dos ruedas, mediante el uso de sensores, motores y un controlador PID (Proporcional-Integral-Derivativo).
+
+El prototipo funciona como un péndulo invertido, utilizando un sensor inercial (IMU) para medir continuamente su inclinación respecto a la posición vertical. Esta información es procesada por un Arduino UNO, que ejecuta el algoritmo de control y envía las señales correspondientes al driver de motores para regular la velocidad y el sentido de giro de los actuadores, corrigiendo las desviaciones y buscando mantener el equilibrio.
