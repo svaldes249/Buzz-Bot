@@ -13,6 +13,12 @@
  
 ## Materiales estructurales
  
-| Material | Uso |
-|---|---|
-| Acrílico | Componentes de soporte de electrónica |
+| Material | Cantidad | Función |
+|---|---|---|
+| Placa de acrílico | 2 | Base estructural del robot. |
+| Separadores cilíndricos | 4 | Mantienen la distancia entre ambos niveles. |
+| Soportes de motor en PLA | 2 | Fijan los motores a la estructura. |
+| Rueda 65 mm | 2 | Permiten el desplazamiento del robot. |
+| Barra de apoyo | 2 | Proporciona estabilidad durante el reposo. |
+
+
